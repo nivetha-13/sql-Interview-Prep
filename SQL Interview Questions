@@ -1,0 +1,9 @@
+1. ROW_NUMBER vs RANK vs DENSE_RANK
+2. CTE vs Subquery
+3. DELETE vs Truncate vs DROP
+4. INNER vs LEFT vs FULL JOIN
+5. CLustered vs Non-clustered Index
+6. WHERE vs HAVING
+7. Window Functions in SQL
+8. Query Performance Optimization
+9. Primary Key vs Unique Key
