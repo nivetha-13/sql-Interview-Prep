@@ -6,6 +6,12 @@ BASIC CONCEPTS
 where - filters raw data (fast)
 groupBy - aggregates data
 having - filters aggregated data (slower than where)
+UNION - removes duplicates
+UNION ALL - keeps all records & it's usually faster
+EXISTS - checks whether a matching row exists & is often preferred for correlated sub queries
+       - where exists ( select 1 from orders o where o.customer_id = c.customer_id)
+IN - compares against a list or subquery result
+
 EXECUTION ORDER
 -------------
 - from
@@ -49,5 +55,29 @@ Q4 : FUNCTIONS IN SQL
 ---------------------
 DATEDIFF -- DATEDIFF('DAY','2024-01-05','2024-01-10')
 O/P : 5 ( no of days b/w 2 dates)
+
+Q5 : CASE STATEMENT
+-------------------
+- case when adds a conditional logic inside a query.
+- it lets you create labelled categories, custom flags or conditional flags, conditional calculations based on rules. 
+CASE WHEN SCORE >= 90 THEN 'A'
+     WHEN SCORE >= 75 AND < 90 THEN 'B'
+     ELSE 'c' END
+
+Q6 : STAR SCHEMA
+-----------------
+1 central fact tables --> sales amount, order_id
+multiple dimension tables 
+- customer details
+- product details
+- calendar attributes
+DIMENSION MODELING
+- SCD
+- SK 
+PERFORMANCE OPTIMIZATION
+- partitioning,
+- indexing
+- denormalization
+- materialized views /aggregates
 
 
