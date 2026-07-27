@@ -1,1 +1,6 @@
+Question 1 : Difference between count(*), count(1), count(0), count(-1), count(col), count(distinct col)
+
+count(*) - row count(null also wil be included)
+count(*), count(1), count(0), count(-1), count('ankit') -- All are same 
+count(dept_name) - it only counts not null values ( it will exclude nulls)
 
