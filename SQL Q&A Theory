@@ -1,5 +1,11 @@
 SQL THEORY CONCEPTS
 ---------------------
+
+BASIC CONCEPTS
+-------------
+where - filters raw data (fast)
+groupBy - aggregates data
+having - filters aggregated data (slower than where)
 EXECUTION ORDER
 -------------
 - from
@@ -43,3 +49,5 @@ Q4 : FUNCTIONS IN SQL
 ---------------------
 DATEDIFF -- DATEDIFF('DAY','2024-01-05','2024-01-10')
 O/P : 5 ( no of days b/w 2 dates)
+
+
