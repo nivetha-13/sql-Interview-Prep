@@ -80,4 +80,18 @@ PERFORMANCE OPTIMIZATION
 - denormalization
 - materialized views /aggregates
 
+SCD - slowly changing dimension
+
+Type 0 - no chnage allowed . Eg : DOB, PAN
+Type 1 - Overwrite (No history)
+       - Eg : correcting email ( we only care about latest information)
+       - when old data is not imp (email, typo conversion)
+TYPE 2 - to maintain historica; tracking ( dept, address, salary history)
+TYPE 3 - Previous value only
+       - Eg : customer previous city. 
+TYPE 4 - seperate history table ( product price change)
+- Applications only needs latest price, but analytics team wants historical prices. 
+
+
+
 
