@@ -1,6 +1,45 @@
+SQL THEORY CONCEPTS
+---------------------
+EXECUTION ORDER
+-------------
+- from
+- where
+- groupby
+- having
+- select
+- order by
+
 Question 1 : Difference between count(*), count(1), count(0), count(-1), count(col), count(distinct col)
 
 count(*) - row count(null also wil be included)
 count(*), count(1), count(0), count(-1), count('ankit') -- All are same 
 count(dept_name) - it only counts not null values ( it will exclude nulls)
 
+Q2 : Data lake vs Warehouse
+---------------------------
+DATA LAKE 
+- is great at holding huge volumes of raw data cheaply. it is flexible, scalable & perfect for ingestion, archival,
+replay& long term storage. 
+
+WAREHOUSE
+- it gives the business a place to query data quickly
+- model it cleanly,
+- enforce structure
+- manage access properly
+- & get the same answer every time the same question is asked. 
+
+Q3 : WINDOW FUNCTION
+---------------------
+row_number() - unique row numbering
+rank() - ranking with gap
+dense_rank() - ranking w/o gaps
+lead() - look forward / look at the next row value
+LEAD SYNTAX
+lead(time) over (partition by emp_id order by time) as next_time
+lag() - look back
+
+
+Q4 : FUNCTIONS IN SQL
+---------------------
+DATEDIFF -- DATEDIFF('DAY','2024-01-05','2024-01-10')
+O/P : 5 ( no of days b/w 2 dates)
