@@ -1,1 +1,31 @@
+DATABASE vs DATAWAREHOUSE vs DATALAKE
 
+DATABASE
+- transactional data
+- OLTP ( online transaction processing)
+- structured data
+- recent data - day to day data
+- Example : Online banking transaction
+oracle,
+mysql
+- schema on write -> if there us any mismatch, (mismatch in datatype) with the structure then we will get an error.
+- the cost to store the data in DB is high.
+
+DATAWAREHOUSE
+- Analytical purpose where we require a lot of historical data to find the insights.
+- The moment we run complex queries on our database with an intent to do some analysis then your day to day transaction will become slow
+- we take the data from database & migrate it to datawarehouse to do analytical processing
+- we get the data from multiple sources
+- structured data - schema on write
+- storage cost is high but lesser than your database
+
+DATA LAKE ( ADLS GEN2)
+- to get insights from huge amount of data.
+- the data is present in its raw form. structured / unstructured
+- log file - we can directly have this file in raw form in datalake.
+- ETL process - extract, load , transform 
+- cost effective
+- schema in read
+
+when to use a datawarehouse / datbase for serving layer -- when you do reporting
+when to use a nosql for your serving layer -- when your bulind a custom UI
